@@ -16,7 +16,7 @@ var isInview = function(_el, _opts) {
         _windowHeight = window.innerHeight || document.documentElement.clientHeight || document.body.clientHeight, // 윈도우 크기
         _scrollTop = document.documentElement.scrollTop || document.body.scrollTop, // 스크롤 탑
         _scrollBottom = _scrollTop + _windowHeight,
-        _elOffset = $el.offset,
+        _elOffset = $el.offset(),
         _elementTop = _elOffset.top, // 객체 상단 위치
         _elementBottom = _elOffset.top + $el.height(); // 객체 하단 위치
 
