@@ -16,8 +16,9 @@ var isInview = function(_el, _opts) {
         _windowHeight = window.innerHeight || document.documentElement.clientHeight || document.body.clientHeight, // 윈도우 크기
         _scrollTop = document.documentElement.scrollTop || document.body.scrollTop, // 스크롤 탑
         _scrollBottom = _scrollTop + _windowHeight,
-        _elementTop = $el.offset().top, // 객체 상단 위치
-        _elementBottom = $el.offset().top + $el.height(); // 객체 하단 위치
+        _elOffset = $el.offset,
+        _elementTop = _elOffset.top, // 객체 상단 위치
+        _elementBottom = _elOffset.top + $el.height(); // 객체 하단 위치
 
     var _getPercent = function(_int, _percent){ // 퍼센트 처리, _getPercent(100, 0.5);
         var _result = Math.floor(_int * _percent);
