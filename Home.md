@@ -4,6 +4,7 @@
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
+- [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
 - [extend](https://github.com/riix/labs/wiki/extend)
