@@ -1,5 +1,4 @@
 #### common function
-- [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
@@ -7,3 +6,7 @@
 - [extend](https://github.com/riix/labs/wiki/extend)
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
+
+### jQuery Extended Function
+- [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
+- [$.fn.checkAll](https://github.com/riix/labs/wiki/$.fn.checkAll)
