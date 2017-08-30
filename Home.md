@@ -13,3 +13,4 @@
 - [$.fn.checkAll](https://github.com/riix/labs/wiki/$.fn.checkAll)
 - [$.fn.spinner](https://github.com/riix/labs/wiki/$.fn.spinner)
 - [$.fn.placeholder](https://github.com/riix/labs/wiki/$.fn.placeholder)
+- [$.fn.rollover](https://github.com/riix/labs/wiki/$.fn.rollover)
