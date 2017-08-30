@@ -1,19 +1,19 @@
 ```javascript
 // call function
-function callFunc(_callback, _el, _param) {
-    _callback = (typeof _callback == 'string') ? window[_callback] : _callback;
-    if (typeof _callback == 'function') {
-        _el = (typeof _el == 'undefined') ? null : _el;
-        _param = (_param === null) ? '' : _param;
+function callFunc(_func, _context, _args) {
+    _func = (typeof _func == 'string') ? window[_func] : _func;
+    if (typeof _func == 'function') {
+        _context = (typeof _context == 'undefined') ? null : _context;
+        _args = (_args === null) ? '' : _args;
         setTimeout(function() {
             try {
-                _callback.call(_el, _param);
+                _func.call(_context, _args);
             } catch (e) {
-                console.log('callFunc', _callback);
+                console.log('callFunc', _func);
             }
         }, 1);
     } else {
-        console.log('callFunc', _callback);
+        console.log('callFunc', _func);
         return false;
     }
 }
