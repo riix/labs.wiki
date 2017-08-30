@@ -22,3 +22,13 @@ function debounce(_func, _wait, _immediate) {
     };
 };
 ```
+
+```javascript
+$.throttle = (function() {
+    var _timerThrottle;
+    return function(_fn, _delay) {
+        clearTimeout(_timerThrottle);
+        _timerThrottle = setTimeout(_fn, _delay);
+    };
+}());
+```
