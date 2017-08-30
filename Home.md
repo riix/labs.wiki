@@ -1,4 +1,5 @@
 #### common function
+- [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
 - [extend](https://github.com/riix/labs/wiki/extend)
