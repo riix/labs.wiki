@@ -18,3 +18,4 @@
 - [$.fn.spinner](https://github.com/riix/labs/wiki/$.fn.spinner)
 - [$.fn.placeholder](https://github.com/riix/labs/wiki/$.fn.placeholder)
 - [$.fn.rollover](https://github.com/riix/labs/wiki/$.fn.rollover)
+- [$.fn.every](https://github.com/riix/labs/wiki/$.fn.every)
