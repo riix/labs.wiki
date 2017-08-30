@@ -6,6 +6,7 @@
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
 - [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
+- [isLocalHost](https://github.com/riix/labs/wiki/isLocalHost)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
 - [extend](https://github.com/riix/labs/wiki/extend)
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
