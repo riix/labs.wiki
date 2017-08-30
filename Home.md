@@ -11,6 +11,7 @@
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
 - [openPopup](https://github.com/riix/labs/wiki/openPopup)
+- [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
 - [onImagesLoaded](https://github.com/riix/labs/wiki/onImagesLoaded)
 
 ### jQuery Extended Function
