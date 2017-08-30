@@ -6,7 +6,7 @@
 * }, 250);
 * window.addEventListener('resize', myEfficientFn);
 */
-var debounce = function(_func, wait, immediate) {
+function debounce(_func, wait, immediate) {
 	var timeout;
 	return _function() {
 		var context = this,
