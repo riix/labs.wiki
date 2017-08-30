@@ -5,7 +5,7 @@ var _setting = {
   age: 22
 };
 var _opts = {};
-var _extend = function(a, b) {
+var extend = function(a, b) {
 	for (var key in b) {
 		if (b.hasOwnProperty(key)) {
 			a[key] = b[key];
