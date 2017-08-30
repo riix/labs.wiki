@@ -12,3 +12,4 @@
 - [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
 - [$.fn.checkAll](https://github.com/riix/labs/wiki/$.fn.checkAll)
 - [$.fn.spinner](https://github.com/riix/labs/wiki/$.fn.spinner)
+- [$.fn.placeholder](https://github.com/riix/labs/wiki/$.fn.placeholder)
