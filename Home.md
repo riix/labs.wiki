@@ -1,5 +1,6 @@
 #### Common Function
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
+- [getRandomInArray](https://github.com/riix/labs/wiki/getRandomInArray)
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
