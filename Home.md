@@ -6,6 +6,7 @@
 - [extend](https://github.com/riix/labs/wiki/extend)
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
+- [openPopup](https://github.com/riix/labs/wiki/openPopup)
 
 ### jQuery Extended Function
 - [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
