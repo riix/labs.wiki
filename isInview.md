@@ -4,7 +4,7 @@ if (isInview($el, { top: 0.1, bottom: 0.1 }) === true) {
     // do
 }
 */
-var isInview = function(_el, _opts) {
+function isInview(_el, _opts) {
 
     var _setting = $.extend({
         top: 0, // 상단 마진, 윈도우 크기에서 몇 퍼센트 (0.25);
