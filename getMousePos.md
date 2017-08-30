@@ -2,7 +2,7 @@
 /*
 http://www.quirksmode.org/js/events_properties.html#position
 */
-var getMousePos = function(e) {
+function getMousePos(e) {
 	var _event = e,
 		posx = 0,
 		posy = 0;
