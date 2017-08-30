@@ -6,19 +6,19 @@
 * }, 250);
 * window.addEventListener('resize', myEfficientFn);
 */
-function debounce(_func, wait, immediate) {
-	var timeout;
-	return _function() {
-		var context = this,
-			args = arguments;
-		var later = _function() {
-			timeout = null;
-			if (!immediate) _func.apply(context, args);
-		};
-		var callNow = immediate && !timeout;
-		clearTimeout(timeout);
-		timeout = setTimeout(later, wait);
-		if (callNow) _func.apply(context, args);
-	};
+function debounce(_func, _wait, _immediate) {
+    var timeout;
+    return _function() {
+        var _context = this,
+            _args = arguments;
+        var _later = _function() {
+            timeout = null;
+            if (!_immediate) _func.apply(_context, _args);
+        };
+        var callNow = _immediate && !timeout;
+        clearTimeout(timeout);
+        timeout = setTimeout(_later, _wait);
+        if (callNow) _func.apply(_context, _args);
+    };
 };
 ```
