@@ -1,4 +1,4 @@
-#### common function
+#### Common Function
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
