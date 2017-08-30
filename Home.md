@@ -25,3 +25,6 @@
 
 ### Open Sources
 - [scrollMonitor.js](https://codepen.io/riix/pen/KvrxrV)
+
+### Favorites
+- [Codrops](https://tympanus.net/codrops/)
