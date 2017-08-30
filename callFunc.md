@@ -1,4 +1,5 @@
 ```javascript
+// call function
 function callFunc(_callback, _el, _param) {
     _callback = (typeof _callback == 'string') ? window[_callback] : _callback;
     if (typeof _callback == 'function') {
