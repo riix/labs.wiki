@@ -17,3 +17,25 @@ $.extend($.easing, {
     }
 });
 ```
+
+```javascript
+var _extendjQAnimationEasing = (function() {
+
+    var easingNames = {};
+
+    $.each(["Quad", "Cubic", "Quart", "Quint", "Expo"], function(i, name) {
+        easingNames[name] = function(p) {
+            return Math.pow(p, i + 2);
+        };
+    });
+
+    $.each(easingNames, function(name, easeIn) {
+        $.easing["easeInOut" + name] = function(p) {
+            return p < 0.5 ? easeIn(p * 2) / 2 : 1 - easeIn(p * -2 + 2) / 2;
+        };
+    });
+
+    $.easing.def = 'easeInOutQuad';
+
+}());
+```
