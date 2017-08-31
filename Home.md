@@ -1,4 +1,4 @@
-### Common Function
+### [jQuery Extend Common Function](https://github.com/riix/labs/wiki/extend.js)
 - [isLocalHost](https://github.com/riix/labs/wiki/isLocalHost)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
