@@ -6,12 +6,12 @@
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
-- [extend](https://github.com/riix/labs/wiki/extend)
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
 - [openPopup](https://github.com/riix/labs/wiki/openPopup)
 - [onImagesLoaded](https://github.com/riix/labs/wiki/onImagesLoaded)
 
 ### Utility Function
+- [extend](https://github.com/riix/labs/wiki/extend)
 - [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
