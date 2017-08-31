@@ -1,3 +1,4 @@
+```javascript
 var $document = $document || $(document);
 
 $.extend({
@@ -210,3 +211,4 @@ function onClickPopup(e){
 $document.on('click', '.js-popup', function(e) {
     onClickPopup(e);
 });
+```
