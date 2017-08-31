@@ -4,7 +4,6 @@
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
 - [getUriParam](https://github.com/riix/labs/wiki/getUriParam)
 - [getAnchor](https://github.com/riix/labs/wiki/getAnchor)
-- [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
 - [isLocalHost](https://github.com/riix/labs/wiki/isLocalHost)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
@@ -14,6 +13,9 @@
 - [openPopup](https://github.com/riix/labs/wiki/openPopup)
 - [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
 - [onImagesLoaded](https://github.com/riix/labs/wiki/onImagesLoaded)
+
+### Utility Function
+- [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
 
 ### jQuery Extended Function
 - [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
