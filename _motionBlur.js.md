@@ -1,6 +1,7 @@
 # Dom 객체에 이동 방향에 따른 Blur Filter 효과를 적용
 
 [Demo](https://codepen.io/riix/pen/RZEQpO)
+[Gist](https://gist.github.com/riix/ff953ecf312e1a0f0f22f92811266225)
 
 ### _motionBlur.js
 ```javascript
@@ -162,13 +163,13 @@ $document.on('click', '.js-toggle-el', function(e){ // set toggle handler
 });
 
 $document.on('click', '.js-toggle-el', function(e){ // start blur
-    $.blur.start(800);
+    $.blur.start(800); // transition-duration 과 같아야 함
     return false;
 });
 
 // init
 $.blur.init($('.js-blur'), {
-    multiplier: 0.9
+    multiplier: 0.9 // 옵션
 });
 ```
 
