@@ -26,7 +26,7 @@
 - [$.fn.every](https://github.com/riix/labs/wiki/$.fn.every)
 
 ### jQuery Function
-- [$.extend]()
+- [$.extend](https://github.com/riix/labs/wiki/$.extend)
 
 ### Open Sources
 - [scrollMonitor.js](https://codepen.io/riix/pen/KvrxrV)
