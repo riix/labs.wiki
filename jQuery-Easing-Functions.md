@@ -23,6 +23,7 @@ $.extend({
         easeInOutElastic: function(t) { return (t -= 0.5) < 0 ? (0.01 + 0.01 / t) * Math.sin(50 * t) : (0.02 - 0.01 / t) * Math.sin(50 * t) + 1; },
         def: 'easeOutQuad' // console.log('easing', $.easing.default);
     }
+});
 ```
 
 ```javascript
