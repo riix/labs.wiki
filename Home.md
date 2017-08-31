@@ -30,6 +30,9 @@
 ### Plugin
 - [motionBlur.js](https://github.com/riix/labs/wiki/motionBlur.js)
 
+### HTML Format
+- [HTML5 Boilerplate](https://github.com/riix/labs/wiki/HTML5-Boilerplate)
+
 ### jQuery Function
 - [$.extend](https://github.com/riix/labs/wiki/$.extend)
 
