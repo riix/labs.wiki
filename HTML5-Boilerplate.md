@@ -47,5 +47,4 @@ $(function(){
 
 ### CDN
 - jQuery 3.2.1 - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js
-- jQuery 3.2.1 slim - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js
 - jQuery 2.2.4 - https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js
