@@ -44,3 +44,8 @@ $(function(){
 <link rel="stylesheet/less" type="text/css" href="less/style.less">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/less.js/2.7.2/less.js"></script>
 ```
+
+### CDN
+- jQuery 3.2.1 - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js
+- jQuery 3.2.1 slim - https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.slim.min.js
+- jQuery 2.2.4 - https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js
