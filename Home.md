@@ -22,7 +22,7 @@
 - [jQuery Easing Functions](https://github.com/riix/labs/wiki/jQuery-Easing-Functions)
 - [$.fn.checkAll](https://github.com/riix/labs/wiki/$.fn.checkAll)
 - [$.fn.spinner](https://github.com/riix/labs/wiki/$.fn.spinner)
-- [$.fn.placeholder](https://github.com/riix/labs/wiki/$.fn.placeholder) HTML5 Form
+- [$.fn.placeholder](https://github.com/riix/labs/wiki/$.fn.placeholder)
 - [$.fn.imgPlaceHolder](https://github.com/riix/labs/wiki/$.fn.imgPlaceHolder)
 - [$.fn.rollover](https://github.com/riix/labs/wiki/$.fn.rollover)
 - [$.fn.every](https://github.com/riix/labs/wiki/$.fn.every)
