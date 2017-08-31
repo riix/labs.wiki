@@ -9,10 +9,10 @@
 - [extend](https://github.com/riix/labs/wiki/extend)
 - [debounce/throttle](https://github.com/riix/labs/wiki/debounce,-throttle)
 - [openPopup](https://github.com/riix/labs/wiki/openPopup)
-- [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
 - [onImagesLoaded](https://github.com/riix/labs/wiki/onImagesLoaded)
 
 ### Utility Function
+- [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
 - [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
