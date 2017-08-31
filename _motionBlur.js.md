@@ -1,3 +1,8 @@
+# Dom 객체에 이동 방향에 따른 Blur Filter 효과를 적용
+
+[Demo](https://codepen.io/riix/pen/RZEQpO)
+
+### _motionBlur.js
 ```javascript
 (function($){
 
@@ -147,4 +152,29 @@
 })(window.jQuery);
 ```
 
-[Demo](https://codepen.io/riix/pen/RZEQpO)
+### Init
+```javascript
+$document.on('click', '.js-toggle-el', function(e){ // set toggle handler
+    var $this = $(e.target);
+    $this = ($this.is('a')) ? $this : $this.closest('a');
+    var $target = $($this.attr('href'));
+    $.toggleElementClass($target);
+});
+
+$document.on('click', '.js-toggle-el', function(e){ // start blur
+    $.blur.start(800);
+    return false;
+});
+
+// init
+$.blur.init($('.js-blur'), {
+    multiplier: 0.9
+});
+```
+
+### HTML
+```html
+<div id="test1" class="js-blur" data-blur-multiplier="0.9" data-blur-dir="x">
+    <img />
+</div>
+```
