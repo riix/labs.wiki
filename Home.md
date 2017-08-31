@@ -25,6 +25,9 @@
 - [$.fn.rollover](https://github.com/riix/labs/wiki/$.fn.rollover)
 - [$.fn.every](https://github.com/riix/labs/wiki/$.fn.every)
 
+### jQuery Function
+- [$.extend]()
+
 ### Open Sources
 - [scrollMonitor.js](https://codepen.io/riix/pen/KvrxrV)
 - [Tiny Scrollbar](https://baijs.com/tinyscrollbar/)
