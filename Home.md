@@ -27,6 +27,7 @@
 
 ### Open Sources
 - [scrollMonitor.js](https://codepen.io/riix/pen/KvrxrV)
+- [tinyScrollbar](https://baijs.com/tinyscrollbar/)
 
 ### Favorites
 - [Codrops](https://tympanus.net/codrops/)
