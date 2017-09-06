@@ -28,7 +28,7 @@
 - [$.fn.every](https://github.com/riix/labs/wiki/$.fn.every)
 
 ### CSS
-- [Pretty Selectbox)(https://github.com/riix/labs/wiki/CSS-Pretty-Selectbox)
+- [Pretty Selectbox](https://github.com/riix/labs/wiki/CSS-Pretty-Selectbox)
 
 ### Plugin
 - [motionBlur.js](https://github.com/riix/labs/wiki/motionBlur.js)
