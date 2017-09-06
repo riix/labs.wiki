@@ -1,4 +1,4 @@
-```
+```css
 // pretty selectbox
 .no-ie select.select {
     padding-right: 30px;
