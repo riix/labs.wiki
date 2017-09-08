@@ -1,6 +1,7 @@
 ### [jQuery Extend Common Function](https://github.com/riix/labs/wiki/extend.js)
 - [isLocalHost](https://github.com/riix/labs/wiki/isLocalHost)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
+- [isMobile](https://github.com/riix/labs/wiki/isMobile)
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
 - [getRandomInArray](https://github.com/riix/labs/wiki/getRandomInArray)
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
