@@ -11,6 +11,7 @@
 - [openPopup](https://github.com/riix/labs/wiki/openPopup)
 - [onImagesLoaded](https://github.com/riix/labs/wiki/onImagesLoaded)
 - [toggleElementClass](https://github.com/riix/labs/wiki/toggleElementClass)
+- [removeMatchClass](https://github.com/riix/labs/wiki/removeMatchClass)
 
 ### Utility Function
 - [extend](https://github.com/riix/labs/wiki/extend)
