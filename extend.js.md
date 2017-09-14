@@ -201,6 +201,17 @@ $.extend({
         _el.toggleClass(_class);
         _el.toggleClass(_classReverse, (!_el.hasClass(_class)));
     }
+    removeMatchClass: function(_el, _str){ // 엘리먼트의 특정 문자열을 포함한 클래스는 제거
+        var _class = _el.attr('class');
+        if (_class === undefined) return false;
+        _class = _class.split(' ');
+        _el.removeClass();
+        for (var i = 0; i < _class.length; i++) {
+            if (!_class[i].match(_str)){
+                _el.addClass(_class[i]);
+            }
+        }
+    }
 });
 
 /*
