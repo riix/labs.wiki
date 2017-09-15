@@ -16,7 +16,7 @@
 ### Utility Function
 - [extend](https://github.com/riix/labs/wiki/extend)
 - [onDocumentReady](https://github.com/riix/labs/wiki/onDocumentReady)
-- [onMouseWheelScroll] (https://github.com/riix/labs/wiki/onMouseWheelScroll)
+- [onMouseWheelScroll](https://github.com/riix/labs/wiki/onMouseWheelScroll)
 - [getMousePos](https://github.com/riix/labs/wiki/getMousePos)
 - [cookie](https://github.com/riix/labs/wiki/cookie)
 - [getImgNaturalSize](https://github.com/riix/labs/wiki/getImgNaturalSize)
