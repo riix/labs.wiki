@@ -2,6 +2,7 @@
 - [isLocalHost](https://github.com/riix/labs/wiki/isLocalHost)
 - [isInview](https://github.com/riix/labs/wiki/isInview)
 - [isMobile](https://github.com/riix/labs/wiki/isMobile)
+- [getResponsive](https://github.com/riix/labs/wiki/getResponsive)
 - [getRandom](https://github.com/riix/labs/wiki/getRandom)
 - [getRandomInArray](https://github.com/riix/labs/wiki/getRandomInArray)
 - [getUniqId](https://github.com/riix/labs/wiki/getUniqId)
