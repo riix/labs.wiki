@@ -9,7 +9,7 @@
         var $detectorSm = $('#detectorSm'),
             _isDetected = false,
             _prevMode = null,
-            _isSm = true; // 초기,
+            _isSm = true, // 초기,
             _isOldIE = window.params.is.oldIE || false;
         var _core = function(){
             if (_isDetected !== true){
