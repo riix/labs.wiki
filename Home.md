@@ -46,6 +46,7 @@
 ### Open Sources
 - [scrollMonitor.js](https://codepen.io/riix/pen/KvrxrV)
 - [Tiny Scrollbar](https://baijs.com/tinyscrollbar/)
+- [Skrollr CustomData](https://github.com/riix/labs/wiki/Skrollr-Custom-Data)
 
 ### Favorites
 - [Codrops](https://tympanus.net/codrops/)
